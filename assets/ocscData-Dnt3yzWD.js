@@ -1,4 +1,4 @@
-import{S as v,b as q}from"./ocscGen-xDyk7-im.js";import"./index-C7FbB4Fx.js";import"./exam-hsk4-jDPBdl-F.js";import"./exam-hsk5-CoEx8lRw.js";import"./vocab-data-BJ15DnEP.js";const x=`ตารางแสดงงบประมาณรายจ่ายด้านการพัฒนาระบบดิจิทัลของ 4 หน่วยงาน (หน่วย: ล้านบาท)
+import{S as v,b as q}from"./ocscGen-Me6JCEjp.js";import"./index-r8twW0vA.js";import"./exam-hsk4-jDPBdl-F.js";import"./exam-hsk5-CoEx8lRw.js";import"./vocab-data-BJ15DnEP.js";const x=`ตารางแสดงงบประมาณรายจ่ายด้านการพัฒนาระบบดิจิทัลของ 4 หน่วยงาน (หน่วย: ล้านบาท)
 หน่วยงาน | ปี 2566 | ปี 2567 | ปี 2568
 กรม A    |   120   |   150   |   180
 กรม B    |   200   |   220   |   264
